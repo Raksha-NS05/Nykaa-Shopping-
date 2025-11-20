@@ -1,0 +1,10 @@
+.replit
+replit.nix
+.config/
+.upm/
+.cache/
+.breakpoints
+.DS_Store
+*.log
+composer.phar
+vendor/
